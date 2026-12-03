@@ -9,6 +9,7 @@ use App\Http\Controllers\NilaiAkademikController;
 use App\Http\Controllers\TransaksiController;
 use App\Http\Controllers\LaporanController;
 use App\Http\Controllers\LaporanPerpusController;
+use App\Http\Controllers\KeamananController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -113,3 +114,9 @@ Route::get('/kontak', function () {
 Route::get('/tentang', function () {
     return view('tentang');
 })->name('tentang');
+
+
+Route::prefix('lab-keamanan')->group(function () {
+    Route::get('/', [KeamananController::class, 'index']);
+    Route::post('/komentar', [KeamananController::class, 'simpanKomentar']);
+});
