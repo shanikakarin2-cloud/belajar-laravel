@@ -10,5 +10,7 @@
     <p><b>Jam Buka:</b> Senin - Jumat, 08.00 - 16.00 WIB</p>
     <br>
     <a href="/">Kembali ke Home</a> | <a href="/tentang">Tentang</a>
+    <hr>
+    <p style="text-align: center; font-size: 12px; color: #888;">© 2026 Belajar Laravel - Pertemuan 18 Git & GitHub</p>
 </body>
 </html>
