@@ -79,7 +79,6 @@ Route::get('/perpus/katalog-api', function () {
     return view('perpus_katalog_api');
 });
 
-
 // ===== PERTEMUAN16 - LATIHAN NILAI AKADEMIK =====
 Route::prefix('uji-nilai')->group(function () {
     Route::get('/', [NilaiAkademikController::class, 'index']);
@@ -105,3 +104,12 @@ Route::prefix('laporan-perpus')->group(function () {
     Route::get('/pdf', [LaporanPerpusController::class, 'exportPdf']);
     Route::get('/excel', [LaporanPerpusController::class, 'exportExcel']);
 });
+
+// ===== PERTEMUAN 18 - FITUR KONTAK & TENTANG (Branch fitur-kontak) =====
+Route::get('/kontak', function () {
+    return view('kontak');
+})->name('kontak');
+
+Route::get('/tentang', function () {
+    return view('tentang');
+})->name('tentang');
